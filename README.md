@@ -1,40 +1,47 @@
-[![author](https://img.shields.io/badge/author-arefosco-brightgreen)](https://www.linkedin.com/in/andrerefosco/) [![](https://img.shields.io/badge/python-3.7+-blue.svg)](https://www.python.org/downloads/release/python-365/) [![GPLv3 license](https://img.shields.io/badge/License-GPLv3-blue.svg)](http://perso.crans.org/besson/LICENSE.html) [![contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat)](https://github.com/carlosfab/data_science/issues)
+<p align="center"><img src="banner.png" alt="Banner"></p>
 
-<p align="center">
-  <img src="banner.png" >
-</p>
+# André Refosco — IA aplicada a negócios | Dados e BI
 
-# Andre Refosco
-<sub>*Data Scientist, Project Manager, Certified Scrum Master - CSM®* </sub>
+🇧🇷 Português · [🇺🇸 English](README.en.md)
 
-One of the greatest challenges nowadays is the transition of people and businesses from analog to digital transformation. Therefore, I seek to help people and organizations to assimilate digital transformation through an agile perspective of the world.
-My main objective is to help people and businesses to obtain results through the agile development of projects using innovation, technology, knowledge, leadership and continuous improvement.
-I have experience in Project Management, Agile Projects, Innovation, Technology, Continuous Improvement, User Experience, Products and Data.
-
-**Background in:** Python, Machine Learning, Data Science, Project Management, Agile Project Management.
-
-**Links:**
-* [LinkedIn](https://www.linkedin.com/in/andrerefosco/)
-* [Gitgub](https://github.com/arefosco)
-* [Medium](https://medium.com/@arefosco)
-
-
-
-
+Transformo dados operacionais em decisão: extraio, organizo e analiso dados de negócio com **SQL e Python**, entrego painéis de **BI** e construo ferramentas com **LLMs** (busca semântica, agentes e automações) que resolvem problemas reais de empresas. Venho de gestão de projetos e métodos ágeis (CSM®), o que me ajuda a ligar a análise ao resultado de negócio.
 
 ---
 
+## Casos em destaque
 
-## Projetos:
-Veja meus projetos:
+| Caso | Problema de negócio | Stack | Link |
+|---|---|---|---|
+| **NF Analytics** | Empresa sem visão consolidada de faturamento e clientes. O pipeline lê notas fiscais (XML/PDF), agrega por cliente, mês e ano e publica um painel com faturamento, concentração de receita e clientes que pararam de comprar (oportunidades de reativação). | Python, ETL, JSON, HTML/JS, Vercel | [Case (dados fictícios)](cases/nf-analytics/README.md) |
+| **Normas RAG** | Engenheiros perdiam tempo procurando itens em centenas de normas técnicas em PDF. Índice de busca por item (SQLite FTS5) com servidor MCP, para que agentes de IA consultem e citem normas: 280 documentos, ~32 mil trechos indexados, com avaliação de acerto nos 5 primeiros resultados. | Python, SQLite FTS5, PyMuPDF, MCP, LLMs | [normas-rag](https://github.com/arefosco/normas-rag) |
+| **Time de agentes de IA para projetos BIM** | Coordenação de disciplinas de engenharia (arquitetura, estrutura, MEP, HVAC, incêndio). Time de 9 agentes de LLM com papéis definidos (gerente de projeto, gerente BIM, revisor etc.), portões de aprovação e consulta às normas via Normas RAG. | LLMs, agentes, MCP | Projeto privado (descrição sob demanda) |
+| **Pokémon TCG Price Analyzer** | Identificar oportunidades de arbitragem comparando preços de cartas entre TCGplayer (EUA), Cardmarket (Europa) e o mercado brasileiro. | TypeScript, Next.js, Prisma | [pokemon-tcg-price-analyzer](https://github.com/arefosco/pokemon-tcg-price-analyzer) |
+| **Airbnb Milão** | Análise exploratória de preços e ofertas do Airbnb em Milão para entender o que faz o preço da diária variar. | Python, pandas | [airbnb_data_analysis_milan](https://github.com/arefosco/airbnb_data_analysis_milan) |
+| **Panorama COVID-19 no Brasil** | Análise de dados públicos da pandemia no Brasil (casos, óbitos e evolução). | Python, pandas | [panorama-covid-19-brasil](https://github.com/arefosco/panorama-covid-19-brasil) |
 
-* **Data Science: Investigando o naufrágio do Titanic:** [VEJA AQUI](https://github.com/arefosco/data_science/blob/master/meu_projeto-titanic/Meu_Projeto-titanic.ipynb)
-* **Análise dos índices de suicídio no Brasil:** [VEJA AQUI](https://github.com/arefosco/data_science/blob/master/meu_projeto-setembro-amarelo.ipynb)
-* **Gráfico Waffle:** [VEJA AQUI](https://github.com/arefosco/data_science/blob/master/meu_projeto-grafico-waffle-em-python.ipynb)
-* **Machine Learning para Detectar Câncer de Mama** [VEJA AQUI](https://github.com/arefosco/data_science/blob/master/meu_projeto-machine-learning-detec-cancer-mama.ipynb)
-* **Airbnb Data Analysis Milan** [VEJA AQUI](https://github.com/arefosco/airbnb_data_analysis_milan/blob/36e32540cb33760048af3e6f5485eff5ba07ac7f/airbnb_data_analysis_milan.ipynb)
-* **Panorama do Covid-19 no Mundo e no Brasil** [VEJA AQUI](https://github.com/arefosco/panorama-covid-19-brasil/blob/99e195cd8594a84ddd619e5496fc821bb2f9b9ba/Projeto_Panorama_do_COVID_19_no_Brasil.ipynb)
-* **Detecção de Fraudes em Cartões de Crédito** [VEJA AQUI](https://github.com/arefosco/deteccao-fraude-cartoes-de-credito/blob/f1e17f1093174c8be18566f9edd3b7231d45456b/PROJETO_Detec%C3%A7%C3%A3o_de_Fraude_em_Cart%C3%B5es_de_Cr%C3%A9dito.ipynb)
-* **Churn Prediction para Empresa de Telecomunicações** [VEJA AQUI](https://github.com/arefosco/data_science/blob/master/Projeto_Churn_Prediction_para_uma_empresa_de_Telecomunica%C3%A7%C3%B5es.ipynb)
-* **Análise de Desmatamento Ilegal na Terra Indígena Igarapé Laje** [VEJA AQUI](https://github.com/arefosco/data_science/blob/master/An%C3%A1lise_de_desmatamento_ilegal_Terra_Ind%C3%ADgena.ipynb)
-* **Dashboard de previsão de preço de ações com Streamlit** [VEJA AQUI](https://github.com/arefosco/stock-forecast) 
+## Stack
+
+- **Dados:** SQL (SQLite, DuckDB, PostgreSQL), Python (pandas, scikit-learn, PyCaret)
+- **BI:** Power BI, painéis web
+- **IA:** LLMs, RAG e busca textual, agentes, MCP
+- **Engenharia:** FastAPI, Git, Docker
+
+## Estudos
+
+Notebooks de cursos e estudos de 2022 e 2023 ficam em [`estudos/`](estudos/):
+
+- [Churn Prediction em telecomunicações](<estudos/Projeto_Churn_Prediction_para_uma_empresa_de_Telecomunicações.ipynb>)
+- [Avaliação de risco de crédito](<estudos/[PROJETO]_Avaliação_de_Risco_de_Crédito.ipynb>)
+- [Análise de desmatamento ilegal em Terra Indígena](<estudos/Análise_de_desmatamento_ilegal_Terra_Indígena.ipynb>)
+- [Titanic: classificação de sobreviventes](<estudos/meu_projeto-titanic/Meu_Projeto-titanic.ipynb>)
+- [Machine Learning para detectar câncer de mama](<estudos/meu_projeto-machine-learning-detec-cancer-mama.ipynb>)
+- [Índices de suicídio no Brasil (Setembro Amarelo)](<estudos/meu_projeto-setembro-amarelo.ipynb>)
+- [Gráfico waffle em Python](<estudos/meu_projeto-grafico-waffle-em-python.ipynb>)
+- [Classificação com PyCaret](<estudos/[PROJETO]_Classificação_com_PyCaret_erro.ipynb>)
+- [Airbnb Milão (notebook original)](<estudos/airbnb_data_analysis_milan.ipynb>)
+- [Estatística, partes 1 e 2 (Alura)](estudos/Alura/)
+
+## Contato
+
+- LinkedIn: [linkedin.com/in/andrerefosco](https://www.linkedin.com/in/andrerefosco/)
+- GitHub: [github.com/arefosco](https://github.com/arefosco)

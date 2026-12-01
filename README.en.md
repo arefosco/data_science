@@ -1,0 +1,47 @@
+<p align="center"><img src="banner.png" alt="Banner"></p>
+
+# André Refosco — Applied AI for Business | Data & BI
+
+[🇧🇷 Português](README.md) · 🇺🇸 English
+
+I turn operational data into decisions: I extract, organize and analyze business data with **SQL and Python**, deliver **BI** dashboards, and build **LLM** tools (search, agents and automations) that solve real business problems. My background in project management and agile (CSM®) helps me tie analysis to business outcomes.
+
+---
+
+## Featured cases
+
+| Case | Business problem | Stack | Link |
+|---|---|---|---|
+| **NF Analytics** | A company had no consolidated view of revenue and customers. The pipeline reads Brazilian invoices (NF-e XML/PDF), aggregates them by customer, month and year, and publishes a dashboard with revenue, revenue concentration and customers who stopped buying (win-back opportunities). | Python, ETL, JSON, HTML/JS, Vercel | [Case (fictitious data)](cases/nf-analytics/README.en.md) |
+| **Normas RAG** | Engineers spent too long looking up clauses across hundreds of technical-standard PDFs. A clause-level search index (SQLite FTS5) exposed as an MCP server so AI agents can query and cite standards: 280 documents, ~32k indexed chunks, evaluated by top-5 hit rate. | Python, SQLite FTS5, PyMuPDF, MCP, LLMs | [normas-rag](https://github.com/arefosco/normas-rag) |
+| **AI agent team for BIM projects** | Coordinating engineering disciplines (architecture, structure, MEP, HVAC, fire safety). A team of 9 LLM agents with defined roles (project manager, BIM manager, reviewer, etc.), approval gates and standards lookup through Normas RAG. | LLMs, agents, MCP | Private project (details on request) |
+| **Pokémon TCG Price Analyzer** | Find arbitrage opportunities by comparing card prices across TCGplayer (US), Cardmarket (EU) and the Brazilian market. | TypeScript, Next.js, Prisma | [pokemon-tcg-price-analyzer](https://github.com/arefosco/pokemon-tcg-price-analyzer) |
+| **Airbnb Milan** | Exploratory analysis of Airbnb listings in Milan to understand what drives nightly prices. | Python, pandas | [airbnb_data_analysis_milan](https://github.com/arefosco/airbnb_data_analysis_milan) |
+| **COVID-19 in Brazil** | Analysis of public pandemic data in Brazil (cases, deaths and trends). | Python, pandas | [panorama-covid-19-brasil](https://github.com/arefosco/panorama-covid-19-brasil) |
+
+## Stack
+
+- **Data:** SQL (SQLite, DuckDB, PostgreSQL), Python (pandas, scikit-learn, PyCaret)
+- **BI:** Power BI, web dashboards
+- **AI:** LLMs, RAG and text search, agents, MCP
+- **Engineering:** FastAPI, Git, Docker
+
+## Studies
+
+Course and study notebooks from 2022–2023 live in [`estudos/`](estudos/) (in Portuguese):
+
+- [Telecom churn prediction](<estudos/Projeto_Churn_Prediction_para_uma_empresa_de_Telecomunicações.ipynb>)
+- [Credit risk assessment](<estudos/[PROJETO]_Avaliação_de_Risco_de_Crédito.ipynb>)
+- [Illegal deforestation in Indigenous lands](<estudos/Análise_de_desmatamento_ilegal_Terra_Indígena.ipynb>)
+- [Titanic: survival classification](<estudos/meu_projeto-titanic/Meu_Projeto-titanic.ipynb>)
+- [Machine learning for breast cancer detection](<estudos/meu_projeto-machine-learning-detec-cancer-mama.ipynb>)
+- [Suicide rates in Brazil](<estudos/meu_projeto-setembro-amarelo.ipynb>)
+- [Waffle charts in Python](<estudos/meu_projeto-grafico-waffle-em-python.ipynb>)
+- [Classification with PyCaret](<estudos/[PROJETO]_Classificação_com_PyCaret_erro.ipynb>)
+- [Airbnb Milan (original notebook)](<estudos/airbnb_data_analysis_milan.ipynb>)
+- [Statistics, parts 1 and 2 (Alura)](estudos/Alura/)
+
+## Contact
+
+- LinkedIn: [linkedin.com/in/andrerefosco](https://www.linkedin.com/in/andrerefosco/)
+- GitHub: [github.com/arefosco](https://github.com/arefosco)
