@@ -16,6 +16,7 @@ I turn operational data into decisions: I extract, organize and analyze business
 | **Normas RAG** | Engineers spent too long looking up clauses across hundreds of technical-standard PDFs. A clause-level search index (SQLite FTS5) exposed as an MCP server so AI agents can query and cite standards: 280 documents, ~32k indexed chunks, evaluated by top-5 hit rate. | Python, SQLite FTS5, PyMuPDF, MCP, LLMs | [normas-rag](https://github.com/arefosco/normas-rag) |
 | **AI agent team for BIM projects** | Coordinating engineering disciplines (architecture, structure, MEP, HVAC, fire safety). A team of 9 LLM agents with defined roles (project manager, BIM manager, reviewer, etc.), approval gates and standards lookup through Normas RAG. | LLMs, agents, MCP | Private project (details on request) |
 | **Uniform Insights** | A uniform manufacturer chose colors, fabrics and fits by gut feeling. A trend-intelligence app **planned in 5 phases and 21 sprints** (spec, backlog and plan published) and executed sprint by sprint with an AI agent, with a planned-vs-delivered breakdown. | Next.js, Prisma, PostgreSQL, AI agents, Scrum | [uniform-trends-insights](https://github.com/arefosco/uniform-trends-insights) |
+| **Deforestation in an Indigenous Territory (computer vision)** | Monitor vegetation loss (a sign of illegal mining) using public data. Landsat 8 via Google Earth Engine, NDVI and Otsu segmentation (OpenCV) within the official FUNAI boundary, validated against MapBiomas: 1.3 to 1.8 p.p. of forest lost from 2013 to 2023 in the Igarapé Lage territory (Rondônia), accelerating in 2023 and concentrated on the edges. | Python, Earth Engine, GDAL, OpenCV | [Case](cases/desmatamento-terra-indigena/README.en.md) |
 | **Pokémon TCG Price Analyzer** | Find arbitrage opportunities by comparing card prices across TCGplayer (US), Cardmarket (EU) and the Brazilian market. | TypeScript, Next.js, Prisma | [pokemon-tcg-price-analyzer](https://github.com/arefosco/pokemon-tcg-price-analyzer) |
 | **Airbnb Milan** | Exploratory analysis of Airbnb listings in Milan to understand what drives nightly prices. | Python, pandas | [airbnb_data_analysis_milan](https://github.com/arefosco/airbnb_data_analysis_milan) |
 | **COVID-19 in Brazil** | Analysis of public pandemic data in Brazil (cases, deaths and trends). | Python, pandas | [panorama-covid-19-brasil](https://github.com/arefosco/panorama-covid-19-brasil) |
@@ -24,7 +25,7 @@ I turn operational data into decisions: I extract, organize and analyze business
 
 - **Data:** SQL (SQLite, DuckDB, PostgreSQL), Python (pandas, scikit-learn, PyCaret)
 - **BI:** Power BI, web dashboards
-- **AI:** LLMs, RAG and text search, agents, MCP
+- **AI:** LLMs, RAG and text search, agents, MCP, computer vision (OpenCV)
 - **Engineering:** FastAPI, Git, Docker
 
 ## Studies
@@ -33,7 +34,6 @@ Course and study notebooks from 2022–2023 live in [`estudos/`](estudos/) (in P
 
 - [Telecom churn prediction](<estudos/Projeto_Churn_Prediction_para_uma_empresa_de_Telecomunicações.ipynb>)
 - [Credit risk assessment](<estudos/[PROJETO]_Avaliação_de_Risco_de_Crédito.ipynb>)
-- [Illegal deforestation in Indigenous lands](<estudos/Análise_de_desmatamento_ilegal_Terra_Indígena.ipynb>)
 - [Titanic: survival classification](<estudos/meu_projeto-titanic/Meu_Projeto-titanic.ipynb>)
 - [Machine learning for breast cancer detection](<estudos/meu_projeto-machine-learning-detec-cancer-mama.ipynb>)
 - [Suicide rates in Brazil](<estudos/meu_projeto-setembro-amarelo.ipynb>)
