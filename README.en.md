@@ -31,17 +31,17 @@ I turn operational data into decisions: I extract, organize and analyze business
 
 ## Studies
 
-Course and study notebooks from 2022–2023 live in [`estudos/`](estudos/) (in Portuguese):
+Course and study notebooks from 2022–2023 live in [`estudos/`](estudos/) (in Portuguese). In December 2026 they went through a method review: two were fixed and re-run, one got a warning, and two were archived.
 
-- [Telecom churn prediction](<estudos/Projeto_Churn_Prediction_para_uma_empresa_de_Telecomunicações.ipynb>)
-- [Credit risk assessment](<estudos/[PROJETO]_Avaliação_de_Risco_de_Crédito.ipynb>)
-- [Titanic: survival classification](<estudos/meu_projeto-titanic/Meu_Projeto-titanic.ipynb>)
-- [Machine learning for breast cancer detection](<estudos/meu_projeto-machine-learning-detec-cancer-mama.ipynb>)
+- [Telecom churn, **corrected version**](estudos/churn_v2_corrigido.ipynb): pipeline with undersampling inside cross-validation and Optuna on training data only. Test set: ROC AUC 0.852, recall 0.807. The [2022 original](<estudos/Projeto_Churn_Prediction_para_uma_empresa_de_Telecomunicações.ipynb>) leaked test data into tuning.
+- [Breast cancer detection, **corrected version**](estudos/cancer_mama_v2_corrigido.ipynb): stratified cross-validation, focused on malignant recall. Test set: recall 0.925, ROC AUC 0.996. The [original](estudos/meu_projeto-machine-learning-detec-cancer-mama.ipynb) used the `id` column as a feature.
+- [Titanic: survival classification](<estudos/meu_projeto-titanic/Meu_Projeto-titanic.ipynb>): learning exercise. Accuracy was measured on the training set (warning in the notebook).
 - [Suicide rates in Brazil](<estudos/meu_projeto-setembro-amarelo.ipynb>)
 - [Waffle charts in Python](<estudos/meu_projeto-grafico-waffle-em-python.ipynb>)
-- [Classification with PyCaret](<estudos/[PROJETO]_Classificação_com_PyCaret_erro.ipynb>)
 - [Airbnb Milan (original notebook)](<estudos/airbnb_data_analysis_milan.ipynb>)
 - [Statistics, parts 1 and 2 (Alura)](estudos/Alura/)
+
+Archived as incomplete or methodologically flawed: [`estudos/arquivo/`](estudos/arquivo/) (PyCaret classification and credit risk).
 
 ## Contact
 

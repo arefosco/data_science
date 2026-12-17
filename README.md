@@ -31,17 +31,17 @@ Transformo dados operacionais em decisão: extraio, organizo e analiso dados de 
 
 ## Estudos
 
-Notebooks de cursos e estudos de 2022 e 2023 ficam em [`estudos/`](estudos/):
+Notebooks de cursos e estudos de 2022 e 2023 ficam em [`estudos/`](estudos/). Em dezembro de 2026 eles passaram por uma revisão de método: dois foram corrigidos e reexecutados, um ganhou um aviso e dois foram arquivados.
 
-- [Churn Prediction em telecomunicações](<estudos/Projeto_Churn_Prediction_para_uma_empresa_de_Telecomunicações.ipynb>)
-- [Avaliação de risco de crédito](<estudos/[PROJETO]_Avaliação_de_Risco_de_Crédito.ipynb>)
-- [Titanic: classificação de sobreviventes](<estudos/meu_projeto-titanic/Meu_Projeto-titanic.ipynb>)
-- [Machine Learning para detectar câncer de mama](<estudos/meu_projeto-machine-learning-detec-cancer-mama.ipynb>)
+- [Churn em telecomunicações, **versão corrigida**](estudos/churn_v2_corrigido.ipynb): pipeline com undersampling dentro da validação cruzada e Optuna só no treino. No teste: ROC AUC 0,852 e recall 0,807. O [original de 2022](<estudos/Projeto_Churn_Prediction_para_uma_empresa_de_Telecomunicações.ipynb>) tinha vazamento de dados no tuning.
+- [Câncer de mama, **versão corrigida**](estudos/cancer_mama_v2_corrigido.ipynb): validação cruzada estratificada, com foco no recall de malignos. No teste: recall 0,925 e ROC AUC 0,996. O [original](estudos/meu_projeto-machine-learning-detec-cancer-mama.ipynb) usava a coluna `id` como variável.
+- [Titanic: classificação de sobreviventes](<estudos/meu_projeto-titanic/Meu_Projeto-titanic.ipynb>): estudo de aprendizado. A acurácia foi medida no treino (há um aviso no notebook).
 - [Índices de suicídio no Brasil (Setembro Amarelo)](<estudos/meu_projeto-setembro-amarelo.ipynb>)
 - [Gráfico waffle em Python](<estudos/meu_projeto-grafico-waffle-em-python.ipynb>)
-- [Classificação com PyCaret](<estudos/[PROJETO]_Classificação_com_PyCaret_erro.ipynb>)
 - [Airbnb Milão (notebook original)](<estudos/airbnb_data_analysis_milan.ipynb>)
 - [Estatística, partes 1 e 2 (Alura)](estudos/Alura/)
+
+Arquivados por estarem incompletos ou com erro de método: [`estudos/arquivo/`](estudos/arquivo/) (classificação com PyCaret e risco de crédito).
 
 ## Contato
 
