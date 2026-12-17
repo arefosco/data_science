@@ -1,6 +1,6 @@
 <p align="center"><img src="banner.png" alt="Banner"></p>
 
-# André Refosco — Applied AI for Business | Data & BI
+# André Refosco — Data Science & Applied AI for Business | ML, LLMs & Dashboards
 
 [🇧🇷 Português](README.md) · 🇺🇸 English
 
@@ -15,7 +15,7 @@ I turn operational data into decisions: I extract, organize and analyze business
 | **Olist Retail (SQL + Looker Studio)** | Where a marketplace loses revenue and satisfaction: 100k orders in PostgreSQL (Docker), star schema, 10 analytical queries and a dashboard. A 4+ day delay drops the score from 4.3 to 2.1; 30% of sellers account for 54% of delays; 3% repeat rate. | PostgreSQL, Docker, SQL, Looker Studio | [varejo-sql-dashboard](https://github.com/arefosco/varejo-sql-dashboard) |
 | **NF Analytics** | A company had no consolidated view of revenue and customers. The pipeline reads Brazilian invoices (NF-e XML/PDF), aggregates them by customer, month and year, and publishes a dashboard with revenue, revenue concentration and customers who stopped buying (win-back opportunities). | Python, ETL, JSON, HTML/JS, Vercel | [Case (fictitious data)](cases/nf-analytics/README.en.md) |
 | **Normas RAG** | Engineers spent too long looking up clauses across hundreds of technical-standard PDFs. A clause-level search index (SQLite FTS5) exposed as an MCP server so AI agents can query and cite standards: 280 documents, ~32k indexed chunks, evaluated by top-5 hit rate. | Python, SQLite FTS5, PyMuPDF, MCP, LLMs | [normas-rag](https://github.com/arefosco/normas-rag) |
-| **AI agent team for BIM projects** | Coordinating engineering disciplines (architecture, structure, MEP, HVAC, fire safety). A team of 9 LLM agents with defined roles (project manager, BIM manager, reviewer, etc.), approval gates and standards lookup through Normas RAG. | LLMs, agents, MCP | Private project (details on request) |
+| **AI agent team for BIM projects** | Coordinating engineering disciplines (architecture, structure, MEP, HVAC, fire safety). A team of 9 LLM agents with defined roles (project manager, BIM manager, reviewer, etc.), approval gates and standards lookup through Normas RAG. | LLMs, agents, MCP | [bim-ai-agents](https://github.com/arefosco/bim-ai-agents) |
 | **Uniform Insights** | A uniform manufacturer chose colors, fabrics and fits by gut feeling. A trend-intelligence app **planned in 5 phases and 21 sprints** (spec, backlog and plan published) and executed sprint by sprint with an AI agent, with a planned-vs-delivered breakdown. | Next.js, Prisma, PostgreSQL, AI agents, Scrum | [uniform-trends-insights](https://github.com/arefosco/uniform-trends-insights) |
 | **Deforestation in an Indigenous Territory (computer vision)** | Monitor vegetation loss (a sign of illegal mining) using public data. Landsat 8 via Google Earth Engine, NDVI and Otsu segmentation (OpenCV) within the official FUNAI boundary, validated against MapBiomas: 1.3 to 1.8 p.p. of forest lost from 2013 to 2023 in the Igarapé Lage territory (Rondônia), accelerating in 2023 and concentrated on the edges. | Python, Earth Engine, GDAL, OpenCV | [Case](cases/desmatamento-terra-indigena/README.en.md) |
 | **Pokémon TCG Price Analyzer** | Find arbitrage opportunities by comparing card prices across TCGplayer (US), Cardmarket (EU) and the Brazilian market. | TypeScript, Next.js, Prisma | [pokemon-tcg-price-analyzer](https://github.com/arefosco/pokemon-tcg-price-analyzer) |
@@ -25,7 +25,7 @@ I turn operational data into decisions: I extract, organize and analyze business
 ## Stack
 
 - **Data:** SQL (SQLite, DuckDB, PostgreSQL), Python (pandas, scikit-learn, PyCaret)
-- **BI:** Power BI, web dashboards
+- **BI:** Looker Studio, Power BI, web dashboards
 - **AI:** LLMs, RAG and text search, agents, MCP, computer vision (OpenCV)
 - **Engineering:** FastAPI, Git, Docker
 

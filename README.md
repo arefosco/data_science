@@ -1,6 +1,6 @@
 <p align="center"><img src="banner.png" alt="Banner"></p>
 
-# André Refosco — IA aplicada a negócios | Dados e BI
+# André Refosco — Ciência de dados e IA aplicada a negócios | ML, LLMs e dashboards
 
 🇧🇷 Português · [🇺🇸 English](README.en.md)
 
@@ -15,7 +15,7 @@ Transformo dados operacionais em decisão: extraio, organizo e analiso dados de 
 | **Varejo Olist (SQL + Looker Studio)** | Onde um marketplace perde receita e satisfação: 100 mil pedidos em PostgreSQL (Docker), esquema estrela, 10 consultas analíticas e dashboard. Atraso de 4+ dias derruba a nota de 4,3 para 2,1; 30% dos vendedores concentram 54% dos atrasos; recompra de 3%. | PostgreSQL, Docker, SQL, Looker Studio | [varejo-sql-dashboard](https://github.com/arefosco/varejo-sql-dashboard) |
 | **NF Analytics** | Empresa sem visão consolidada de faturamento e clientes. O pipeline lê notas fiscais (XML/PDF), agrega por cliente, mês e ano e publica um painel com faturamento, concentração de receita e clientes que pararam de comprar (oportunidades de reativação). | Python, ETL, JSON, HTML/JS, Vercel | [Case (dados fictícios)](cases/nf-analytics/README.md) |
 | **Normas RAG** | Engenheiros perdiam tempo procurando itens em centenas de normas técnicas em PDF. Índice de busca por item (SQLite FTS5) com servidor MCP, para que agentes de IA consultem e citem normas: 280 documentos, ~32 mil trechos indexados, com avaliação de acerto nos 5 primeiros resultados. | Python, SQLite FTS5, PyMuPDF, MCP, LLMs | [normas-rag](https://github.com/arefosco/normas-rag) |
-| **Time de agentes de IA para projetos BIM** | Coordenação de disciplinas de engenharia (arquitetura, estrutura, MEP, HVAC, incêndio). Time de 9 agentes de LLM com papéis definidos (gerente de projeto, gerente BIM, revisor etc.), portões de aprovação e consulta às normas via Normas RAG. | LLMs, agentes, MCP | Projeto privado (descrição sob demanda) |
+| **Time de agentes de IA para projetos BIM** | Coordenação de disciplinas de engenharia (arquitetura, estrutura, MEP, HVAC, incêndio). Time de 9 agentes de LLM com papéis definidos (gerente de projeto, gerente BIM, revisor etc.), portões de aprovação e consulta às normas via Normas RAG. | LLMs, agentes, MCP | [bim-ai-agents](https://github.com/arefosco/bim-ai-agents) |
 | **Uniform Insights** | Fabricante de uniformes decidia cores, tecidos e modelagens por intuição. App de inteligência de tendências **planejado em 5 fases e 21 sprints** (especificação, backlog e plano publicados) e executado sprint a sprint com agente de IA, com quadro planejado × executado. | Next.js, Prisma, PostgreSQL, agentes de IA, Scrum | [uniform-trends-insights](https://github.com/arefosco/uniform-trends-insights) |
 | **Desmatamento em Terra Indígena (visão computacional)** | Monitorar perda de vegetação (indício de garimpo ilegal) com dados públicos. Landsat 8 via Google Earth Engine, NDVI e segmentação com Otsu (OpenCV) no limite oficial da FUNAI, validado com o MapBiomas: perda de 1,3 a 1,8 p.p. de floresta de 2013 a 2023 na TI Igarapé Lage (RO), acelerando em 2023 e concentrada nas bordas. | Python, Earth Engine, GDAL, OpenCV | [Case](cases/desmatamento-terra-indigena/README.md) |
 | **Pokémon TCG Price Analyzer** | Identificar oportunidades de arbitragem comparando preços de cartas entre TCGplayer (EUA), Cardmarket (Europa) e o mercado brasileiro. | TypeScript, Next.js, Prisma | [pokemon-tcg-price-analyzer](https://github.com/arefosco/pokemon-tcg-price-analyzer) |
@@ -25,7 +25,7 @@ Transformo dados operacionais em decisão: extraio, organizo e analiso dados de 
 ## Stack
 
 - **Dados:** SQL (SQLite, DuckDB, PostgreSQL), Python (pandas, scikit-learn, PyCaret)
-- **BI:** Power BI, painéis web
+- **BI:** Looker Studio, Power BI, painéis web
 - **IA:** LLMs, RAG e busca textual, agentes, MCP, visão computacional (OpenCV)
 - **Engenharia:** FastAPI, Git, Docker
 
