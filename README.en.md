@@ -20,7 +20,7 @@ I turn operational data into decisions: I extract, organize and analyze business
 | **Pokémon TCG Price Analyzer** | Find card price arbitrage across the US, Europe and Brazil | TypeScript, Next.js, Prisma | Run of 2026-12-02 with 3,309 cards: 66% average ROI on the top 20 opportunities, net of fees, shipping and FX | [pokemon-tcg-price-analyzer](https://github.com/arefosco/pokemon-tcg-price-analyzer) |
 | **NF Analytics** | A company had no consolidated view of revenue and customers | Python, ETL, JSON, HTML/JS, Vercel | Pipeline from invoices (XML/PDF) to a dashboard with revenue, concentration and customers to win back. The public case uses fictitious data; the real project is private | [Case (fictitious data)](cases/nf-analytics/README.md) |
 | **Airbnb Milan** | What drives nightly prices | Python, pandas | 15,524 listings after cleaning; average nightly rate €176.44; 91.7% are entire homes; Duomo is the priciest area (€249.50) | [airbnb_data_analysis_milan](https://github.com/arefosco/airbnb_data_analysis_milan) |
-| **COVID-19 in Brazil** | Reading public pandemic data | Python, pandas | 2022 study with descriptive conclusions; no outcome metric | [panorama-covid-19-brasil](https://github.com/arefosco/panorama-covid-19-brasil) |
+| **COVID-19 in Brazil** | Reading public pandemic data | Python, pandas | As of 2022-11-30, Brazil ranked 2nd in deaths (689,665) and had the lowest cases-per-death ratio (51.08) among the 5 countries with the most cases | [panorama-covid-19-brasil](https://github.com/arefosco/panorama-covid-19-brasil) |
 
 ## Stack
 

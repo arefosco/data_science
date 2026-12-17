@@ -20,7 +20,7 @@ Transformo dados operacionais em decisão: extraio, organizo e analiso dados de 
 | **Pokémon TCG Price Analyzer** | Achar arbitragem de preços de cartas entre EUA, Europa e Brasil | TypeScript, Next.js, Prisma | Execução de 02/12/2026 com 3.309 cartas: ROI médio de 66% nas 20 melhores oportunidades, já descontando taxas, frete e câmbio | [pokemon-tcg-price-analyzer](https://github.com/arefosco/pokemon-tcg-price-analyzer) |
 | **NF Analytics** | Empresa sem visão consolidada de faturamento e clientes | Python, ETL, JSON, HTML/JS, Vercel | Pipeline de notas fiscais (XML/PDF) até o painel de faturamento, concentração de receita e clientes a reativar. O case público usa dados fictícios; o projeto real é privado | [Case (dados fictícios)](cases/nf-analytics/README.md) |
 | **Airbnb Milão** | O que faz o preço da diária variar | Python, pandas | 15.524 anúncios após limpeza; diária média de € 176,44; 91,7% são imóveis inteiros; Duomo é o bairro mais caro (€ 249,50) | [airbnb_data_analysis_milan](https://github.com/arefosco/airbnb_data_analysis_milan) |
-| **Panorama COVID-19 no Brasil** | Leitura de dados públicos da pandemia | Python, pandas | Estudo de 2022 com conclusões descritivas; sem métrica de resultado | [panorama-covid-19-brasil](https://github.com/arefosco/panorama-covid-19-brasil) |
+| **Panorama COVID-19 no Brasil** | Leitura de dados públicos da pandemia | Python, pandas | Até 30/11/2022, o Brasil era o 2º país em mortes (689.665) e tinha a menor razão casos/morte (51,08) entre os 5 países com mais casos | [panorama-covid-19-brasil](https://github.com/arefosco/panorama-covid-19-brasil) |
 
 ## Stack
 
