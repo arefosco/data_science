@@ -8,12 +8,30 @@ Transformo dados operacionais em decisão: extraio, organizo e analiso dados de 
 
 ---
 
-## Casos em destaque
+## Três cases em destaque
+
+### 1. Normas RAG · IA aplicada
+- **Pergunta:** em qual norma técnica, e em qual item, está a resposta para uma dúvida de projeto?
+- **Resultado verificável:** busca textual (SQLite FTS5, sem embeddings) servida a agentes via MCP, em Docker. Acervo real indexado no container em 17/12/2026: 263 PDFs e 27.637 trechos. Na avaliação rodada sobre esse mesmo índice, a norma e o item corretos aparecem entre os 5 primeiros resultados em 31 de 37 perguntas com resposta conhecida (84%), com MRR@10 de 0,716 ([resultados](https://github.com/arefosco/normas-rag/blob/main/eval/resultados.md)).
+- **Limitação:** a busca sempre devolve algum resultado. Nas 6 perguntas sem resposta no acervo, retornou itens de assunto vizinho (6 de 6). Paráfrases sem o termo técnico acertam 10 de 15. Antes de citar, o agente precisa ler o trecho.
+- **Link:** [normas-rag](https://github.com/arefosco/normas-rag)
+
+### 2. Varejo Olist · SQL e BI
+- **Pergunta:** onde um marketplace perde receita e satisfação?
+- **Resultado verificável:** nos 95.560 pedidos entregues e avaliados, a nota média foi 4,31 nos que chegaram 7 ou mais dias antes do prazo e 2,10 nos que atrasaram de 4 a 7 dias (1.748 pedidos, 67,7% deles com nota 1 ou 2). Entre os 424 vendedores com 50 ou mais pedidos, os 30% com mais atrasos somam 53,9% dos atrasos.
+- **Limitação:** é uma associação observada, não um efeito medido. A análise não controla produto, vendedor nem região, e os dados são de 2016 a 2018, de um único marketplace.
+- **Link:** [varejo-sql-dashboard](https://github.com/arefosco/varejo-sql-dashboard) · [painel no Looker Studio](https://datastudio.google.com/reporting/a7215b0d-a048-4788-b02a-f96e7cac442b) · [captura da página de entrega e satisfação](https://github.com/arefosco/varejo-sql-dashboard/blob/main/docs/img/dashboard-02-entrega-satisfacao.png)
+
+### 3. Churn em telecom (v2) · Ciência de dados
+- **Pergunta:** quais clientes têm mais risco de cancelar, para priorizar a retenção?
+- **Resultado verificável:** num teste estratificado de 1.761 clientes, separado antes de qualquer escolha e usado uma única vez, o XGBoost teve ROC AUC de 0,852. Com corte em 0,5, encontrou 377 dos 467 cancelamentos (recall 0,807), com precisão de 0,521 (347 alarmes falsos). O undersampling e o Optuna rodaram só no treino.
+- **Limitação:** um único dataset público (IBM Telco, 7.043 clientes), sem dimensão temporal. O corte de 0,5 não foi definido pelo custo da retenção, e os escores, treinados com undersampling, não são probabilidades calibradas.
+- **Link:** [notebook](estudos/churn_v2_corrigido.ipynb)
+
+## Outros casos
 
 | Caso | Problema de negócio | Stack | Resultado verificado | Link |
 |---|---|---|---|---|
-| **Varejo Olist (SQL + Looker Studio)** | Onde um marketplace perde receita e satisfação | PostgreSQL, Docker, SQL (CTEs, window functions, cohort), Looker Studio | Em 100 mil pedidos, atraso de 4 a 7 dias derruba a nota média de 4,31 para 2,10; os 30% piores vendedores respondem por 53,9% dos atrasos; só 3,04% dos clientes recompram | [varejo-sql-dashboard](https://github.com/arefosco/varejo-sql-dashboard) · [dashboard](https://datastudio.google.com/reporting/a7215b0d-a048-4788-b02a-f96e7cac442b) |
-| **Normas RAG** | Engenheiros perdem tempo procurando itens em centenas de normas técnicas em PDF | Python, SQLite FTS5, PyMuPDF, OCRmyPDF, MCP, Docker, CI | Acervo real de 263 PDFs (27.637 trechos) em container; em 37 perguntas com resposta conhecida, a norma e o item certos aparecem nos 5 primeiros em 31 (84%), MRR@10 0,716 | [normas-rag](https://github.com/arefosco/normas-rag) |
 | **Time de agentes de IA para projetos BIM** | Coordenar disciplinas de engenharia (arquitetura, estrutura, MEP, HVAC, incêndio) | LLMs, Claude Code, MCP, IFC | 9 agentes com papéis e portões P0–P6; case piloto de residência em Toledo-PR do briefing ao anteprojeto (taxa de ocupação 44,4%, permeabilidade 47,3%) com [modelo 3D interativo](https://arefosco.github.io/bim-ai-agents/) | [bim-ai-agents](https://github.com/arefosco/bim-ai-agents) |
 | **Desmatamento em Terra Indígena (visão computacional)** | Monitorar perda de vegetação, indício de garimpo ilegal, com dados públicos | Python, Earth Engine, GDAL, OpenCV | TI Igarapé Lage (RO), 2013–2023: vegetação densa −1,30 p.p. (≈ 1.400 ha) por NDVI + Otsu, validada com o MapBiomas (floresta −1,81 p.p.) | [Case](cases/desmatamento-terra-indigena/README.md) |
 | **Uniform Insights** | Fabricante de uniformes decidia cores, tecidos e modelagens por intuição | Next.js, Prisma, PostgreSQL, agentes de IA, Scrum | Planejado em 5 fases e 21 sprints; 18 sprints entregues (≈ 86%) e publicadas em 22/01/2026, com cortes explícitos no quadro planejado × executado | [uniform-trends-insights](https://github.com/arefosco/uniform-trends-insights) |

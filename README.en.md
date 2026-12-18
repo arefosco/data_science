@@ -8,12 +8,30 @@ I turn operational data into decisions: I extract, organize and analyze business
 
 ---
 
-## Featured cases
+## Three featured cases
+
+### 1. Normas RAG · Applied AI
+- **Question:** which technical standard, and which clause, answers a design question?
+- **Verifiable result:** text search (SQLite FTS5, no embeddings) served to agents over MCP, in Docker. Real collection indexed in the container on 2026-12-17: 263 PDFs and 27,637 chunks. In the evaluation run on that same index, the right standard and clause are in the top 5 results for 31 of 37 questions with a known answer (84%), with an MRR@10 of 0.716 ([results](https://github.com/arefosco/normas-rag/blob/main/eval/resultados.md), in Portuguese).
+- **Limitation:** the search always returns something. On the 6 questions with no answer in the collection, it returned neighboring topics (6 of 6). Paraphrases without the technical term hit 10 of 15. The agent must read the excerpt before citing it.
+- **Link:** [normas-rag](https://github.com/arefosco/normas-rag)
+
+### 2. Olist retail · SQL and BI
+- **Question:** where does a marketplace lose revenue and customer satisfaction?
+- **Verifiable result:** across 95,560 delivered and reviewed orders, the average rating was 4.31 for orders that arrived 7+ days early and 2.10 for orders 4 to 7 days late (1,748 orders, 67.7% of them rated 1 or 2). Among the 424 sellers with 50+ orders, the 30% with the most delays account for 53.9% of delays.
+- **Limitation:** this is an observed association, not a measured effect. The analysis does not control for product, seller or region, and the data covers 2016–2018 from a single marketplace.
+- **Link:** [varejo-sql-dashboard](https://github.com/arefosco/varejo-sql-dashboard) · [Looker Studio dashboard](https://datastudio.google.com/reporting/a7215b0d-a048-4788-b02a-f96e7cac442b) · [screenshot of the delivery and satisfaction page](https://github.com/arefosco/varejo-sql-dashboard/blob/main/docs/img/dashboard-02-entrega-satisfacao.png)
+
+### 3. Telecom churn (v2) · Data science
+- **Question:** which customers are most likely to cancel, so retention can be prioritized?
+- **Verifiable result:** on a stratified test set of 1,761 customers, held out before any choice and used only once, XGBoost reached a ROC AUC of 0.852. At a 0.5 cutoff it found 377 of 467 cancellations (recall 0.807) with a precision of 0.521 (347 false alarms). Undersampling and Optuna ran on training data only.
+- **Limitation:** a single public dataset (IBM Telco, 7,043 customers) with no time dimension. The 0.5 cutoff was not set from retention costs, and the scores, trained with undersampling, are not calibrated probabilities.
+- **Link:** [notebook](estudos/churn_v2_corrigido.ipynb)
+
+## Other cases
 
 | Case | Business problem | Stack | Verified result | Link |
 |---|---|---|---|---|
-| **Olist Retail (SQL + Looker Studio)** | Where a marketplace loses revenue and satisfaction | PostgreSQL, Docker, SQL (CTEs, window functions, cohort), Looker Studio | Across 100k orders, a 4–7 day delay drops the average rating from 4.31 to 2.10; the worst 30% of sellers account for 53.9% of delays; only 3.04% of customers buy again | [varejo-sql-dashboard](https://github.com/arefosco/varejo-sql-dashboard) · [dashboard](https://datastudio.google.com/reporting/a7215b0d-a048-4788-b02a-f96e7cac442b) |
-| **Normas RAG** | Engineers lose time looking up clauses across hundreds of technical-standard PDFs | Python, SQLite FTS5, PyMuPDF, OCRmyPDF, MCP, Docker, CI | Real collection of 263 PDFs (27,637 chunks) in a container; on 37 questions with a known answer, the right standard and clause are in the top 5 for 31 (84%), MRR@10 0.716 | [normas-rag](https://github.com/arefosco/normas-rag) |
 | **AI agent team for BIM projects** | Coordinating engineering disciplines (architecture, structure, MEP, HVAC, fire safety) | LLMs, Claude Code, MCP, IFC | 9 agents with roles and P0–P6 gates; pilot case of a house in Toledo-PR from brief to schematic design (site coverage 44.4%, permeable area 47.3%) with an [interactive 3D model](https://arefosco.github.io/bim-ai-agents/) | [bim-ai-agents](https://github.com/arefosco/bim-ai-agents) |
 | **Deforestation in an Indigenous Territory (computer vision)** | Monitor vegetation loss, a sign of illegal mining, with public data | Python, Earth Engine, GDAL, OpenCV | Igarapé Lage territory (RO), 2013–2023: dense vegetation −1.30 p.p. (≈ 1,400 ha) via NDVI + Otsu, validated against MapBiomas (forest −1.81 p.p.) | [Case](cases/desmatamento-terra-indigena/README.md) |
 | **Uniform Insights** | A uniform manufacturer chose colors, fabrics and fits by gut feeling | Next.js, Prisma, PostgreSQL, AI agents, Scrum | Planned in 5 phases and 21 sprints; 18 sprints delivered (≈ 86%) and released on 2026-01-22, with cuts shown in the planned vs. delivered table | [uniform-trends-insights](https://github.com/arefosco/uniform-trends-insights) |
