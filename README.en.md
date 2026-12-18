@@ -26,7 +26,7 @@ I turn operational data into decisions: I extract, organize and analyze business
 - **Question:** which customers are most likely to cancel, so retention can be prioritized?
 - **Verifiable result:** on a stratified test set of 1,761 customers, held out before any choice and used only once, XGBoost reached a ROC AUC of 0.852. At a 0.5 cutoff it found 377 of 467 cancellations (recall 0.807) with a precision of 0.521 (347 false alarms). Undersampling and Optuna ran on training data only.
 - **Limitation:** a single public dataset (IBM Telco, 7,043 customers) with no time dimension. The 0.5 cutoff was not set from retention costs, and the scores, trained with undersampling, are not calibrated probabilities.
-- **Link:** [notebook](estudos/churn_v2_corrigido.ipynb)
+- **Link:** [notebook](estudos/churn_v2_corrigido.ipynb) · [retention simulator (Plotly + Dash)](estudos/churn_simulador/)
 
 ## Other cases
 

@@ -26,7 +26,7 @@ Transformo dados operacionais em decisão: extraio, organizo e analiso dados de 
 - **Pergunta:** quais clientes têm mais risco de cancelar, para priorizar a retenção?
 - **Resultado verificável:** num teste estratificado de 1.761 clientes, separado antes de qualquer escolha e usado uma única vez, o XGBoost teve ROC AUC de 0,852. Com corte em 0,5, encontrou 377 dos 467 cancelamentos (recall 0,807), com precisão de 0,521 (347 alarmes falsos). O undersampling e o Optuna rodaram só no treino.
 - **Limitação:** um único dataset público (IBM Telco, 7.043 clientes), sem dimensão temporal. O corte de 0,5 não foi definido pelo custo da retenção, e os escores, treinados com undersampling, não são probabilidades calibradas.
-- **Link:** [notebook](estudos/churn_v2_corrigido.ipynb)
+- **Link:** [notebook](estudos/churn_v2_corrigido.ipynb) · [simulador de retenção (Plotly + Dash)](estudos/churn_simulador/)
 
 ## Outros casos
 

@@ -1,0 +1,301 @@
+pct_contatos,contatos,estrategia,cancelamentos_no_grupo,cancelamentos_fora,contatos_sem_cancelamento
+1,13,XGBoost (modelo atual),13.0000,338.0000,0.0000
+1,13,Regressão logística,13.0000,338.0000,0.0000
+1,13,Seleção aleatória (esperado),3.4542,347.5458,9.5458
+2,26,XGBoost (modelo atual),24.0000,327.0000,2.0000
+2,26,Regressão logística,23.0000,328.0000,3.0000
+2,26,Seleção aleatória (esperado),6.9084,344.0916,19.0916
+3,40,XGBoost (modelo atual),37.0000,314.0000,3.0000
+3,40,Regressão logística,36.0000,315.0000,4.0000
+3,40,Seleção aleatória (esperado),10.6283,340.3717,29.3717
+4,53,XGBoost (modelo atual),46.0000,305.0000,7.0000
+4,53,Regressão logística,44.0000,307.0000,9.0000
+4,53,Seleção aleatória (esperado),14.0825,336.9175,38.9175
+5,66,XGBoost (modelo atual),57.0000,294.0000,9.0000
+5,66,Regressão logística,54.0000,297.0000,12.0000
+5,66,Seleção aleatória (esperado),17.5367,333.4633,48.4633
+6,79,XGBoost (modelo atual),67.0000,284.0000,12.0000
+6,79,Regressão logística,66.0000,285.0000,13.0000
+6,79,Seleção aleatória (esperado),20.9909,330.0091,58.0091
+7,92,XGBoost (modelo atual),77.0000,274.0000,15.0000
+7,92,Regressão logística,75.0000,276.0000,17.0000
+7,92,Seleção aleatória (esperado),24.4451,326.5549,67.5549
+8,106,XGBoost (modelo atual),86.0000,265.0000,20.0000
+8,106,Regressão logística,86.0000,265.0000,20.0000
+8,106,Seleção aleatória (esperado),28.1650,322.8350,77.8350
+9,119,XGBoost (modelo atual),95.0000,256.0000,24.0000
+9,119,Regressão logística,97.0000,254.0000,22.0000
+9,119,Seleção aleatória (esperado),31.6192,319.3808,87.3808
+10,132,XGBoost (modelo atual),104.0000,247.0000,28.0000
+10,132,Regressão logística,104.0000,247.0000,28.0000
+10,132,Seleção aleatória (esperado),35.0734,315.9266,96.9266
+11,145,XGBoost (modelo atual),112.0000,239.0000,33.0000
+11,145,Regressão logística,110.0000,241.0000,35.0000
+11,145,Seleção aleatória (esperado),38.5276,312.4724,106.4724
+12,159,XGBoost (modelo atual),119.0000,232.0000,40.0000
+12,159,Regressão logística,119.0000,232.0000,40.0000
+12,159,Seleção aleatória (esperado),42.2475,308.7525,116.7525
+13,172,XGBoost (modelo atual),126.0000,225.0000,46.0000
+13,172,Regressão logística,129.0000,222.0000,43.0000
+13,172,Seleção aleatória (esperado),45.7017,305.2983,126.2983
+14,185,XGBoost (modelo atual),134.0000,217.0000,51.0000
+14,185,Regressão logística,135.0000,216.0000,50.0000
+14,185,Seleção aleatória (esperado),49.1559,301.8441,135.8441
+15,198,XGBoost (modelo atual),144.0000,207.0000,54.0000
+15,198,Regressão logística,145.0000,206.0000,53.0000
+15,198,Seleção aleatória (esperado),52.6101,298.3899,145.3899
+16,211,XGBoost (modelo atual),154.0000,197.0000,57.0000
+16,211,Regressão logística,152.0000,199.0000,59.0000
+16,211,Seleção aleatória (esperado),56.0643,294.9357,154.9357
+17,225,XGBoost (modelo atual),162.0000,189.0000,63.0000
+17,225,Regressão logística,161.0000,190.0000,64.0000
+17,225,Seleção aleatória (esperado),59.7843,291.2157,165.2157
+18,238,XGBoost (modelo atual),170.0000,181.0000,68.0000
+18,238,Regressão logística,170.0000,181.0000,68.0000
+18,238,Seleção aleatória (esperado),63.2385,287.7615,174.7615
+19,251,XGBoost (modelo atual),179.0000,172.0000,72.0000
+19,251,Regressão logística,178.0000,173.0000,73.0000
+19,251,Seleção aleatória (esperado),66.6927,284.3073,184.3073
+20,264,XGBoost (modelo atual),184.0000,167.0000,80.0000
+20,264,Regressão logística,181.0000,170.0000,83.0000
+20,264,Seleção aleatória (esperado),70.1469,280.8531,193.8531
+21,277,XGBoost (modelo atual),191.0000,160.0000,86.0000
+21,277,Regressão logística,185.0000,166.0000,92.0000
+21,277,Seleção aleatória (esperado),73.6011,277.3989,203.3989
+22,291,XGBoost (modelo atual),195.0000,156.0000,96.0000
+22,291,Regressão logística,191.0000,160.0000,100.0000
+22,291,Seleção aleatória (esperado),77.3210,273.6790,213.6790
+23,304,XGBoost (modelo atual),202.0000,149.0000,102.0000
+23,304,Regressão logística,200.0000,151.0000,104.0000
+23,304,Seleção aleatória (esperado),80.7752,270.2248,223.2248
+24,317,XGBoost (modelo atual),210.0000,141.0000,107.0000
+24,317,Regressão logística,209.0000,142.0000,108.0000
+24,317,Seleção aleatória (esperado),84.2294,266.7706,232.7706
+25,330,XGBoost (modelo atual),216.0000,135.0000,114.0000
+25,330,Regressão logística,215.0000,136.0000,115.0000
+25,330,Seleção aleatória (esperado),87.6836,263.3164,242.3164
+26,343,XGBoost (modelo atual),221.0000,130.0000,122.0000
+26,343,Regressão logística,220.0000,131.0000,123.0000
+26,343,Seleção aleatória (esperado),91.1378,259.8622,251.8622
+27,357,XGBoost (modelo atual),226.0000,125.0000,131.0000
+27,357,Regressão logística,226.0000,125.0000,131.0000
+27,357,Seleção aleatória (esperado),94.8577,256.1423,262.1423
+28,370,XGBoost (modelo atual),231.0000,120.0000,139.0000
+28,370,Regressão logística,230.0000,121.0000,140.0000
+28,370,Seleção aleatória (esperado),98.3119,252.6881,271.6881
+29,383,XGBoost (modelo atual),234.0000,117.0000,149.0000
+29,383,Regressão logística,237.0000,114.0000,146.0000
+29,383,Seleção aleatória (esperado),101.7661,249.2339,281.2339
+30,396,XGBoost (modelo atual),238.0000,113.0000,158.0000
+30,396,Regressão logística,241.0000,110.0000,155.0000
+30,396,Seleção aleatória (esperado),105.2203,245.7797,290.7797
+31,410,XGBoost (modelo atual),242.0000,109.0000,168.0000
+31,410,Regressão logística,245.0000,106.0000,165.0000
+31,410,Seleção aleatória (esperado),108.9402,242.0598,301.0598
+32,423,XGBoost (modelo atual),246.0000,105.0000,177.0000
+32,423,Regressão logística,248.0000,103.0000,175.0000
+32,423,Seleção aleatória (esperado),112.3944,238.6056,310.6056
+33,436,XGBoost (modelo atual),251.0000,100.0000,185.0000
+33,436,Regressão logística,255.0000,96.0000,181.0000
+33,436,Seleção aleatória (esperado),115.8486,235.1514,320.1514
+34,449,XGBoost (modelo atual),258.0000,93.0000,191.0000
+34,449,Regressão logística,257.0000,94.0000,192.0000
+34,449,Seleção aleatória (esperado),119.3028,231.6972,329.6972
+35,462,XGBoost (modelo atual),263.0000,88.0000,199.0000
+35,462,Regressão logística,265.0000,86.0000,197.0000
+35,462,Seleção aleatória (esperado),122.7570,228.2430,339.2430
+36,476,XGBoost (modelo atual),267.0000,84.0000,209.0000
+36,476,Regressão logística,268.0000,83.0000,208.0000
+36,476,Seleção aleatória (esperado),126.4769,224.5231,349.5231
+37,489,XGBoost (modelo atual),269.0000,82.0000,220.0000
+37,489,Regressão logística,271.0000,80.0000,218.0000
+37,489,Seleção aleatória (esperado),129.9311,221.0689,359.0689
+38,502,XGBoost (modelo atual),274.0000,77.0000,228.0000
+38,502,Regressão logística,274.0000,77.0000,228.0000
+38,502,Seleção aleatória (esperado),133.3853,217.6147,368.6147
+39,515,XGBoost (modelo atual),282.0000,69.0000,233.0000
+39,515,Regressão logística,276.0000,75.0000,239.0000
+39,515,Seleção aleatória (esperado),136.8395,214.1605,378.1605
+40,528,XGBoost (modelo atual),286.0000,65.0000,242.0000
+40,528,Regressão logística,281.0000,70.0000,247.0000
+40,528,Seleção aleatória (esperado),140.2937,210.7063,387.7063
+41,542,XGBoost (modelo atual),289.0000,62.0000,253.0000
+41,542,Regressão logística,285.0000,66.0000,257.0000
+41,542,Seleção aleatória (esperado),144.0136,206.9864,397.9864
+42,555,XGBoost (modelo atual),292.0000,59.0000,263.0000
+42,555,Regressão logística,287.0000,64.0000,268.0000
+42,555,Seleção aleatória (esperado),147.4678,203.5322,407.5322
+43,568,XGBoost (modelo atual),297.0000,54.0000,271.0000
+43,568,Regressão logística,293.0000,58.0000,275.0000
+43,568,Seleção aleatória (esperado),150.9220,200.0780,417.0780
+44,581,XGBoost (modelo atual),300.0000,51.0000,281.0000
+44,581,Regressão logística,297.0000,54.0000,284.0000
+44,581,Seleção aleatória (esperado),154.3762,196.6238,426.6238
+45,594,XGBoost (modelo atual),304.0000,47.0000,290.0000
+45,594,Regressão logística,302.0000,49.0000,292.0000
+45,594,Seleção aleatória (esperado),157.8304,193.1696,436.1696
+46,608,XGBoost (modelo atual),306.0000,45.0000,302.0000
+46,608,Regressão logística,310.0000,41.0000,298.0000
+46,608,Seleção aleatória (esperado),161.5503,189.4497,446.4497
+47,621,XGBoost (modelo atual),308.0000,43.0000,313.0000
+47,621,Regressão logística,311.0000,40.0000,310.0000
+47,621,Seleção aleatória (esperado),165.0045,185.9955,455.9955
+48,634,XGBoost (modelo atual),310.0000,41.0000,324.0000
+48,634,Regressão logística,312.0000,39.0000,322.0000
+48,634,Seleção aleatória (esperado),168.4587,182.5413,465.5413
+49,647,XGBoost (modelo atual),312.0000,39.0000,335.0000
+49,647,Regressão logística,312.0000,39.0000,335.0000
+49,647,Seleção aleatória (esperado),171.9129,179.0871,475.0871
+50,660,XGBoost (modelo atual),313.0000,38.0000,347.0000
+50,660,Regressão logística,314.0000,37.0000,346.0000
+50,660,Seleção aleatória (esperado),175.3671,175.6329,484.6329
+51,674,XGBoost (modelo atual),313.0000,38.0000,361.0000
+51,674,Regressão logística,314.0000,37.0000,360.0000
+51,674,Seleção aleatória (esperado),179.0871,171.9129,494.9129
+52,687,XGBoost (modelo atual),317.0000,34.0000,370.0000
+52,687,Regressão logística,317.0000,34.0000,370.0000
+52,687,Seleção aleatória (esperado),182.5413,168.4587,504.4587
+53,700,XGBoost (modelo atual),319.0000,32.0000,381.0000
+53,700,Regressão logística,318.0000,33.0000,382.0000
+53,700,Seleção aleatória (esperado),185.9955,165.0045,514.0045
+54,713,XGBoost (modelo atual),319.0000,32.0000,394.0000
+54,713,Regressão logística,321.0000,30.0000,392.0000
+54,713,Seleção aleatória (esperado),189.4497,161.5503,523.5503
+55,727,XGBoost (modelo atual),321.0000,30.0000,406.0000
+55,727,Regressão logística,324.0000,27.0000,403.0000
+55,727,Seleção aleatória (esperado),193.1696,157.8304,533.8304
+56,740,XGBoost (modelo atual),322.0000,29.0000,418.0000
+56,740,Regressão logística,327.0000,24.0000,413.0000
+56,740,Seleção aleatória (esperado),196.6238,154.3762,543.3762
+57,753,XGBoost (modelo atual),324.0000,27.0000,429.0000
+57,753,Regressão logística,328.0000,23.0000,425.0000
+57,753,Seleção aleatória (esperado),200.0780,150.9220,552.9220
+58,766,XGBoost (modelo atual),328.0000,23.0000,438.0000
+58,766,Regressão logística,330.0000,21.0000,436.0000
+58,766,Seleção aleatória (esperado),203.5322,147.4678,562.4678
+59,779,XGBoost (modelo atual),328.0000,23.0000,451.0000
+59,779,Regressão logística,331.0000,20.0000,448.0000
+59,779,Seleção aleatória (esperado),206.9864,144.0136,572.0136
+60,793,XGBoost (modelo atual),330.0000,21.0000,463.0000
+60,793,Regressão logística,331.0000,20.0000,462.0000
+60,793,Seleção aleatória (esperado),210.7063,140.2937,582.2937
+61,806,XGBoost (modelo atual),332.0000,19.0000,474.0000
+61,806,Regressão logística,331.0000,20.0000,475.0000
+61,806,Seleção aleatória (esperado),214.1605,136.8395,591.8395
+62,819,XGBoost (modelo atual),333.0000,18.0000,486.0000
+62,819,Regressão logística,333.0000,18.0000,486.0000
+62,819,Seleção aleatória (esperado),217.6147,133.3853,601.3853
+63,832,XGBoost (modelo atual),337.0000,14.0000,495.0000
+63,832,Regressão logística,333.0000,18.0000,499.0000
+63,832,Seleção aleatória (esperado),221.0689,129.9311,610.9311
+64,845,XGBoost (modelo atual),337.0000,14.0000,508.0000
+64,845,Regressão logística,334.0000,17.0000,511.0000
+64,845,Seleção aleatória (esperado),224.5231,126.4769,620.4769
+65,859,XGBoost (modelo atual),338.0000,13.0000,521.0000
+65,859,Regressão logística,335.0000,16.0000,524.0000
+65,859,Seleção aleatória (esperado),228.2430,122.7570,630.7570
+66,872,XGBoost (modelo atual),338.0000,13.0000,534.0000
+66,872,Regressão logística,337.0000,14.0000,535.0000
+66,872,Seleção aleatória (esperado),231.6972,119.3028,640.3028
+67,885,XGBoost (modelo atual),338.0000,13.0000,547.0000
+67,885,Regressão logística,337.0000,14.0000,548.0000
+67,885,Seleção aleatória (esperado),235.1514,115.8486,649.8486
+68,898,XGBoost (modelo atual),341.0000,10.0000,557.0000
+68,898,Regressão logística,339.0000,12.0000,559.0000
+68,898,Seleção aleatória (esperado),238.6056,112.3944,659.3944
+69,911,XGBoost (modelo atual),341.0000,10.0000,570.0000
+69,911,Regressão logística,340.0000,11.0000,571.0000
+69,911,Seleção aleatória (esperado),242.0598,108.9402,668.9402
+70,925,XGBoost (modelo atual),341.0000,10.0000,584.0000
+70,925,Regressão logística,340.0000,11.0000,585.0000
+70,925,Seleção aleatória (esperado),245.7797,105.2203,679.2203
+71,938,XGBoost (modelo atual),343.0000,8.0000,595.0000
+71,938,Regressão logística,341.0000,10.0000,597.0000
+71,938,Seleção aleatória (esperado),249.2339,101.7661,688.7661
+72,951,XGBoost (modelo atual),344.0000,7.0000,607.0000
+72,951,Regressão logística,342.0000,9.0000,609.0000
+72,951,Seleção aleatória (esperado),252.6881,98.3119,698.3119
+73,964,XGBoost (modelo atual),344.0000,7.0000,620.0000
+73,964,Regressão logística,343.0000,8.0000,621.0000
+73,964,Seleção aleatória (esperado),256.1423,94.8577,707.8577
+74,978,XGBoost (modelo atual),346.0000,5.0000,632.0000
+74,978,Regressão logística,343.0000,8.0000,635.0000
+74,978,Seleção aleatória (esperado),259.8622,91.1378,718.1378
+75,991,XGBoost (modelo atual),346.0000,5.0000,645.0000
+75,991,Regressão logística,343.0000,8.0000,648.0000
+75,991,Seleção aleatória (esperado),263.3164,87.6836,727.6836
+76,1004,XGBoost (modelo atual),346.0000,5.0000,658.0000
+76,1004,Regressão logística,343.0000,8.0000,661.0000
+76,1004,Seleção aleatória (esperado),266.7706,84.2294,737.2294
+77,1017,XGBoost (modelo atual),346.0000,5.0000,671.0000
+77,1017,Regressão logística,344.0000,7.0000,673.0000
+77,1017,Seleção aleatória (esperado),270.2248,80.7752,746.7752
+78,1030,XGBoost (modelo atual),346.0000,5.0000,684.0000
+78,1030,Regressão logística,345.0000,6.0000,685.0000
+78,1030,Seleção aleatória (esperado),273.6790,77.3210,756.3210
+79,1044,XGBoost (modelo atual),346.0000,5.0000,698.0000
+79,1044,Regressão logística,346.0000,5.0000,698.0000
+79,1044,Seleção aleatória (esperado),277.3989,73.6011,766.6011
+80,1057,XGBoost (modelo atual),346.0000,5.0000,711.0000
+80,1057,Regressão logística,346.0000,5.0000,711.0000
+80,1057,Seleção aleatória (esperado),280.8531,70.1469,776.1469
+81,1070,XGBoost (modelo atual),346.0000,5.0000,724.0000
+81,1070,Regressão logística,347.0000,4.0000,723.0000
+81,1070,Seleção aleatória (esperado),284.3073,66.6927,785.6927
+82,1083,XGBoost (modelo atual),347.0000,4.0000,736.0000
+82,1083,Regressão logística,347.0000,4.0000,736.0000
+82,1083,Seleção aleatória (esperado),287.7615,63.2385,795.2385
+83,1096,XGBoost (modelo atual),348.0000,3.0000,748.0000
+83,1096,Regressão logística,347.0000,4.0000,749.0000
+83,1096,Seleção aleatória (esperado),291.2157,59.7843,804.7843
+84,1110,XGBoost (modelo atual),348.0000,3.0000,762.0000
+84,1110,Regressão logística,348.0000,3.0000,762.0000
+84,1110,Seleção aleatória (esperado),294.9357,56.0643,815.0643
+85,1123,XGBoost (modelo atual),349.0000,2.0000,774.0000
+85,1123,Regressão logística,348.0000,3.0000,775.0000
+85,1123,Seleção aleatória (esperado),298.3899,52.6101,824.6101
+86,1136,XGBoost (modelo atual),349.0000,2.0000,787.0000
+86,1136,Regressão logística,349.0000,2.0000,787.0000
+86,1136,Seleção aleatória (esperado),301.8441,49.1559,834.1559
+87,1149,XGBoost (modelo atual),349.0000,2.0000,800.0000
+87,1149,Regressão logística,349.0000,2.0000,800.0000
+87,1149,Seleção aleatória (esperado),305.2983,45.7017,843.7017
+88,1162,XGBoost (modelo atual),349.0000,2.0000,813.0000
+88,1162,Regressão logística,349.0000,2.0000,813.0000
+88,1162,Seleção aleatória (esperado),308.7525,42.2475,853.2475
+89,1176,XGBoost (modelo atual),349.0000,2.0000,827.0000
+89,1176,Regressão logística,350.0000,1.0000,826.0000
+89,1176,Seleção aleatória (esperado),312.4724,38.5276,863.5276
+90,1189,XGBoost (modelo atual),349.0000,2.0000,840.0000
+90,1189,Regressão logística,350.0000,1.0000,839.0000
+90,1189,Seleção aleatória (esperado),315.9266,35.0734,873.0734
+91,1202,XGBoost (modelo atual),349.0000,2.0000,853.0000
+91,1202,Regressão logística,350.0000,1.0000,852.0000
+91,1202,Seleção aleatória (esperado),319.3808,31.6192,882.6192
+92,1215,XGBoost (modelo atual),350.0000,1.0000,865.0000
+92,1215,Regressão logística,350.0000,1.0000,865.0000
+92,1215,Seleção aleatória (esperado),322.8350,28.1650,892.1650
+93,1229,XGBoost (modelo atual),350.0000,1.0000,879.0000
+93,1229,Regressão logística,351.0000,0.0000,878.0000
+93,1229,Seleção aleatória (esperado),326.5549,24.4451,902.4451
+94,1242,XGBoost (modelo atual),350.0000,1.0000,892.0000
+94,1242,Regressão logística,351.0000,0.0000,891.0000
+94,1242,Seleção aleatória (esperado),330.0091,20.9909,911.9909
+95,1255,XGBoost (modelo atual),350.0000,1.0000,905.0000
+95,1255,Regressão logística,351.0000,0.0000,904.0000
+95,1255,Seleção aleatória (esperado),333.4633,17.5367,921.5367
+96,1268,XGBoost (modelo atual),350.0000,1.0000,918.0000
+96,1268,Regressão logística,351.0000,0.0000,917.0000
+96,1268,Seleção aleatória (esperado),336.9175,14.0825,931.0825
+97,1281,XGBoost (modelo atual),350.0000,1.0000,931.0000
+97,1281,Regressão logística,351.0000,0.0000,930.0000
+97,1281,Seleção aleatória (esperado),340.3717,10.6283,940.6283
+98,1295,XGBoost (modelo atual),351.0000,0.0000,944.0000
+98,1295,Regressão logística,351.0000,0.0000,944.0000
+98,1295,Seleção aleatória (esperado),344.0916,6.9084,950.9084
+99,1308,XGBoost (modelo atual),351.0000,0.0000,957.0000
+99,1308,Regressão logística,351.0000,0.0000,957.0000
+99,1308,Seleção aleatória (esperado),347.5458,3.4542,960.4542
+100,1321,XGBoost (modelo atual),351.0000,0.0000,970.0000
+100,1321,Regressão logística,351.0000,0.0000,970.0000
+100,1321,Seleção aleatória (esperado),351.0000,0.0000,970.0000

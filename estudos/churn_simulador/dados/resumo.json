@@ -1,0 +1,26 @@
+{
+  "fonte": "IBM Telco Customer Churn (mesma URL do notebook)",
+  "semente": 42,
+  "base_total": 7043,
+  "teste_reservado_nao_usado": 1761,
+  "treino_interno": 3961,
+  "validacao": 1321,
+  "cancelamentos_validacao": 351,
+  "proporcao_churn_base": 0.2654,
+  "proporcao_churn_treino_interno": 0.2653,
+  "proporcao_churn_validacao": 0.2657,
+  "auc_validacao": {
+    "XGBoost (modelo atual)": 0.8585,
+    "Regressão logística": 0.8567
+  },
+  "xgb_auc_cv_treino_interno": 0.8422,
+  "xgb_hiperparametros": {
+    "n_estimators": 581,
+    "learning_rate": 0.012499970445186654,
+    "max_depth": 2,
+    "subsample": 0.783579656298578,
+    "colsample_bytree": 0.7312240084136695,
+    "min_child_weight": 5
+  },
+  "optuna_tentativas": 40
+}
